@@ -1,0 +1,215 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\views\\shared\\_educatorlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:views\\shared\\_educatorlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\views\\educator\\homepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:views\\educator\\homepage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\views\\student\\myprogress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:views\\student\\myprogress.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\views\\student\\myenrollments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:views\\student\\myenrollments.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\controllers\\educatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:controllers\\educatorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/E_LearningDB/True/SqlTable/dbo.CourseFeedbacks.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:models\\enrollment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\views\\educator\\mycourses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:views\\educator\\mycourses.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|d:\\asp.net project\\aspdotnet core\\e learning\\models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{62F96D59-A89C-4188-BB03-B527D0887693}|E Learning.csproj|solutionrelative:models\\course.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_EducatorLayout.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Shared\\_EducatorLayout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_EducatorLayout.cshtml",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Shared\\_EducatorLayout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_EducatorLayout.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACoAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T05:04:48.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "HomePage.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Educator\\HomePage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Educator\\HomePage.cshtml",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Educator\\HomePage.cshtml",
+              "RelativeToolTip": "Views\\Educator\\HomePage.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAACUAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-23T05:03:07.685Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T15:58:53.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MyProgress.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Student\\MyProgress.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\MyProgress.cshtml",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Student\\MyProgress.cshtml",
+              "RelativeToolTip": "Views\\Student\\MyProgress.cshtml",
+              "ViewState": "AgIAAHwAAAAAAAAAAAAiwIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-20T15:55:17.772Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EducatorController.cs",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Controllers\\EducatorController.cs",
+              "RelativeDocumentMoniker": "Controllers\\EducatorController.cs",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Controllers\\EducatorController.cs",
+              "RelativeToolTip": "Controllers\\EducatorController.cs",
+              "ViewState": "AgIAADgBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-20T15:52:52.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "dbo.CourseFeedbacks.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/E_LearningDB/True/SqlTable/dbo.CourseFeedbacks.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/E_LearningDB/True/SqlTable/dbo.CourseFeedbacks.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-04-17T07:27:59.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Enrollment.cs",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Models\\Enrollment.cs",
+              "RelativeDocumentMoniker": "Models\\Enrollment.cs",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Models\\Enrollment.cs",
+              "RelativeToolTip": "Models\\Enrollment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T03:43:02.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MyEnrollments.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Student\\MyEnrollments.cshtml",
+              "RelativeDocumentMoniker": "Views\\Student\\MyEnrollments.cshtml",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Student\\MyEnrollments.cshtml",
+              "RelativeToolTip": "Views\\Student\\MyEnrollments.cshtml",
+              "ViewState": "AgIAAF0AAAAAAAAAAADwv3AAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-17T03:42:29.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MyCourses.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Educator\\MyCourses.cshtml",
+              "RelativeDocumentMoniker": "Views\\Educator\\MyCourses.cshtml",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Educator\\MyCourses.cshtml",
+              "RelativeToolTip": "Views\\Educator\\MyCourses.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-17T03:42:14.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAFIAAAAAAAAAAADwv14AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-17T03:41:50.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "AppDbContext.cs",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\AppDbContext.cs",
+              "RelativeToolTip": "AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T03:39:21.117Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Course.cs",
+              "DocumentMoniker": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Models\\Course.cs",
+              "RelativeDocumentMoniker": "Models\\Course.cs",
+              "ToolTip": "D:\\ASP.Net Project\\ASPDOTNET CORE\\E Learning\\Models\\Course.cs",
+              "RelativeToolTip": "Models\\Course.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-17T03:39:11.311Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
